@@ -1,6 +1,6 @@
 # SIGUL
 Sistema Integrado de Gestión Universitaria en Linea
-index.html
+index.html 
 <!DOCTYPE html>
 <html lang="es">
 <head>
